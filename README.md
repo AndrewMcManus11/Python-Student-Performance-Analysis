@@ -32,7 +32,7 @@ This project performs an exploratory data analysis (EDA) using Python, Pandas, a
 ---
 
 ## 📁 Repository Structure
-* `student_performance_analysis.ipynb` — Full Python Jupyter Notebook with data processing logic and visualization scripts.
+* `student_performance_analysis.ipynb` — Full Python Jupyter Notebook with data processing logic and visualisation scripts.
 * `exam_scores_by_course.png` — Output bar chart comparing course score averages.
 * `attendance_vs_scores.png` — Output scatter plot showing attendance vs. exam performance.
 * `README.md` — Project summary and analytical findings.

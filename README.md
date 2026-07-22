@@ -1,19 +1,19 @@
-# 🐍 Python Exploratory Data Analysis: Student Performance & Attendance
+# Python Exploratory Data Analysis: Student Performance & Attendance
 
-## 📌 Project Overview
+## Project Overview
 This project performs an exploratory data analysis (EDA) using Python, Pandas, and Matplotlib to inspect academic performance metrics across multiple course fields. It evaluates attendance correlations, course score averages, and identifies key performance benchmarks for student success.
 
 ---
 
-## 🛠️ Tech Stack & Methods
+## Tech Stack & Methods
 * **Language:** Python 3
 * **Libraries:** Pandas, NumPy, Matplotlib
 * **Environment:** Google Colab / Jupyter Notebook
-* **Key Techniques:** Dataframe construction, conditional filtering, group aggregation (`groupby`), and data visualization.
+* **Key Techniques:** Dataframe construction, conditional filtering, group aggregation (`groupby`), and data visualisation.
 
 ---
 
-## 🔍 Key Findings
+## Key Findings
 
 * **Attendance Driver:** Attendance rate shows a direct positive correlation with final exam scores—students with attendance above **85%** consistently scored above **80%** on exams.
 * **Top Performing Field:** **Data Analytics** students achieved the highest average exam score at **86.4%**, followed by **Finance** (**78.7%**) and **Accounting** (**80.3%**).
@@ -21,7 +21,7 @@ This project performs an exploratory data analysis (EDA) using Python, Pandas, a
 
 ---
 
-## 📈 Visualizations
+## Visualisations
 
 ### 1. Average Exam Score by Course Field
 ![Exam Scores by Course](exam_scores_by_course.png)
